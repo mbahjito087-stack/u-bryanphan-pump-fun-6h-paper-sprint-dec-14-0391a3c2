@@ -1,0 +1,4 @@
+output/
+__pycache__/
+transcripts.tar.gz
+node_modules/
